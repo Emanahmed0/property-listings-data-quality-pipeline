@@ -1,0 +1,4 @@
+city,listings,pct_duplicate_copies,pct_price_vs_description,pct_missing_bedrooms,pct_price_per_sqft_outlier,pct_city_inferred,avg_flags_per_listing
+Islamabad,478,7.3,5.6,2.9,0.4,0.0,0.23
+Karachi,497,8.2,11.1,0.8,0.0,0.0,0.22
+Lahore,492,14.8,4.1,2.4,2.4,100.0,0.25

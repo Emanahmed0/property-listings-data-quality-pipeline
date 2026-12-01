@@ -1,0 +1,4 @@
+scenario,listings_used,r2_mean,r2_std,median_abs_pct_error_mean,median_abs_pct_error_std,within_5pct_mean,within_5pct_std
+"A: all listings, random split",1467,0.88,0.016,16.2,1.1,19.1,2.0
+"B: all listings, duplicate-aware split",1467,0.878,0.016,16.0,1.6,19.1,2.4
+"C: unique, outlier-free listings, random split",1304,0.876,0.017,16.8,1.6,18.1,2.3

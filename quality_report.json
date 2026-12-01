@@ -1,0 +1,35 @@
+{
+  "raw_rows": 1467,
+  "exact_duplicate_rows_removed": 0,
+  "pii_matches_in_free_text": 0,
+  "rejected_rows": 0,
+  "rejected_by_reason": {},
+  "clean_rows": 1467,
+  "batch_id": "scrape_2026_nov",
+  "new_listings": 1467,
+  "updated_listings": 0,
+  "price_changes": 0,
+  "duplicate_groups": 97,
+  "non_canonical_copies": 149,
+  "flag_counts_in_warehouse": {
+    "city_mismatch": 0,
+    "price_description_mismatch": 102,
+    "missing_bedrooms": 30,
+    "missing_bathrooms": 39,
+    "baths_exceed_beds": 5,
+    "ppsf_outlier": 14,
+    "area_outlier": 3,
+    "possible_duplicate": 149,
+    "city_inferred": 492
+  },
+  "warehouse_table_rows": {
+    "dim_location": 148,
+    "dim_property_type": 6,
+    "fact_listing": 1467,
+    "price_history": 1467,
+    "rejected_rows": 0,
+    "load_batches": 1
+  },
+  "reconciliation_ok": true,
+  "runtime_seconds": 0.33
+}

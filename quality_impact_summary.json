@@ -1,0 +1,7 @@
+{
+  "splits_per_scenario": 30,
+  "test_size": 0.2,
+  "r2_gap_A_minus_B": 0.002,
+  "error_gap_B_minus_A_pct_points": -0.2,
+  "within_5pct_gap_A_minus_B_pct_points": -0.0
+}

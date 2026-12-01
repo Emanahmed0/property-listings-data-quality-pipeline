@@ -1,0 +1,16 @@
+city,area_name,listings,avg_price_per_sqft,rank_in_city
+Islamabad,F-7,10,51705.0,1
+Islamabad,F-8,10,45116.0,2
+Islamabad,D-12,26,44021.0,3
+Islamabad,I-8,13,37515.0,4
+Islamabad,F-11,10,33049.0,5
+Karachi,DHA Defence,154,43615.0,1
+Karachi,Naya Nazimabad,9,37479.0,2
+Karachi,North Nazimabad,8,26701.0,3
+Karachi,Gulshan-e-Iqbal Town,26,25825.0,4
+Karachi,Malir,11,25640.0,5
+Lahore,Gulberg,20,24841.0,1
+Lahore,Johar Town,12,20272.0,2
+Lahore,DHA Defence,189,19703.0,3
+Lahore,Raiwind Road,19,18519.0,4
+Lahore,Paragon City,11,16141.0,5

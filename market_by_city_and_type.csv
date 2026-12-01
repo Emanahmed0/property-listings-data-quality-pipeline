@@ -1,0 +1,8 @@
+city,property_type,listings,avg_price_crore,avg_area_sqft,avg_price_per_sqft
+Islamabad,House,355,12.22,4202.0,27186.0
+Islamabad,Flat,78,2.79,1812.0,14940.0
+Karachi,House,228,14.07,3683.0,33511.0
+Karachi,Flat,216,4.39,1894.0,22339.0
+Karachi,Upper Portion,9,2.98,1768.0,16145.0
+Lahore,House,383,7.19,3973.0,17780.0
+Lahore,Flat,24,2.96,1404.0,25105.0

@@ -1,0 +1,13 @@
+city,price_band,listings,pct_of_city
+Islamabad,1. under 2 crore,51,11.5
+Islamabad,2. 2-5 crore,120,27.1
+Islamabad,3. 5-10 crore,108,24.4
+Islamabad,4. over 10 crore,164,37.0
+Karachi,1. under 2 crore,95,20.8
+Karachi,2. 2-5 crore,133,29.2
+Karachi,3. 5-10 crore,111,24.3
+Karachi,4. over 10 crore,117,25.7
+Lahore,1. under 2 crore,53,12.6
+Lahore,2. 2-5 crore,156,37.2
+Lahore,3. 5-10 crore,132,31.5
+Lahore,4. over 10 crore,78,18.6
